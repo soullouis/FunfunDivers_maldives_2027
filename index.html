@@ -70,7 +70,7 @@ h1,h2,h3,h4,p,figure,blockquote{margin:0}
 /* ============================================================
    Reveal
    ============================================================ */
-.js .reveal{opacity:0;transform:translateY(20px);transition:opacity .7s cubic-bezier(.22,.61,.36,1),transform .7s cubic-bezier(.22,.61,.36,1)}
+.js .reveal{opacity:1;transform:none;transition:opacity .7s cubic-bezier(.22,.61,.36,1),transform .7s cubic-bezier(.22,.61,.36,1)}
 .js .reveal.is-in{opacity:1;transform:none}
 .js .reveal[data-delay="1"]{transition-delay:.08s}
 .js .reveal[data-delay="2"]{transition-delay:.16s}
@@ -315,7 +315,7 @@ h1,h2,h3,h4,p,figure,blockquote{margin:0}
 .g-item{break-inside:avoid;margin:0 0 14px;animation:gIn .45s ease both}
 @keyframes gIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
 .g-btn{position:relative;display:block;width:100%;border-radius:14px;overflow:hidden;background:#DFE7E7;box-shadow:0 12px 26px -22px rgba(4,20,31,.7);transition:transform .4s cubic-bezier(.22,.61,.36,1),box-shadow .4s}
-.g-btn img{width:100%;height:auto;transition:transform .7s cubic-bezier(.22,.61,.36,1),opacity .5s;opacity:0}
+.g-btn img{width:100%;height:auto;transition:transform .7s cubic-bezier(.22,.61,.36,1),opacity .5s;opacity:1}
 .g-btn img.is-loaded{opacity:1}
 .g-btn:hover{transform:translateY(-3px);box-shadow:0 26px 40px -26px rgba(4,20,31,.7)}
 .g-btn:hover img{transform:scale(1.04)}
@@ -578,10 +578,6 @@ table.rooms .dash{color:rgba(11,34,48,.25)}
             카카오톡으로 문의
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8z"/></svg>
           </a>
-          <button class="btn btn--glass js-hero" type="button" aria-label="메인 이미지 크게 보기">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2M11 8.4v5.2M8.4 11h5.2"/></svg>
-            사진 크게 보기
-          </button>
         </div>
 
         <div class="hero-meta">
@@ -848,7 +844,7 @@ table.rooms .dash{color:rgba(11,34,48,.25)}
               <span class="chip">말레이시아 항공</span>
             </div>
             <button class="flight-zoom js-flight" type="button" aria-label="항공권 이미지 크게 보기">
-              <img src="./images/thumb/flight-malaysia-airlines.png" data-full="./images/flight-malaysia-airlines.png" alt="말레이시아 항공 인천–말레 왕복 항공권 검색 화면" width="745" height="371" loading="lazy" decoding="async">
+              <img src="./images/thumb/flight-malaysia-airlines.png" data-full="./images/flight-malaysia-airlines.png" alt="말레이시아 항공 인천–말레 왕복 항공권 검색 화면" width="745" height="371" decoding="async">
               <span class="zoom-hint" aria-hidden="true">
                 <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.6-3.6M11 8.5v5M8.5 11h5"/></svg>
                 확대
@@ -888,217 +884,217 @@ table.rooms .dash{color:rgba(11,34,48,.25)}
                 <figure class="g-item g-item--lead" data-cat="all" data-label="대표 사진">
           <button class="g-btn" type="button" aria-label="대표 사진 사진 크게 보기">
             <span class="g-badge">대표</span>
-            <img src="./images/thumb/myna-cover.jpg" data-full="./images/myna-cover.jpg" alt="푸른 바다를 항해하는 MYNA 리브어보드 전경" width="750" height="500" loading="lazy" decoding="async">
+            <img src="./images/thumb/myna-cover.jpg" data-full="./images/myna-cover.jpg" alt="푸른 바다를 항해하는 MYNA 리브어보드 전경" width="750" height="500" decoding="async">
             <span class="g-overlay" aria-hidden="true"><span class="g-cat">대표 사진</span><span class="g-zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2M11 8.4v5.2M8.4 11h5.2"/></svg></span></span>
           </button>
         </figure>
         <figure class="g-item" data-cat="upper" data-label="어퍼데크">
           <button class="g-btn" type="button" aria-label="어퍼데크 사진 크게 보기">
             
-            <img src="./images/thumb/upper-deck-1.jpg" data-full="./images/upper-deck-1.jpg" alt="어퍼데크 캐빈 내부, 만타 그림과 푸른 창" width="1600" height="1067" loading="lazy" decoding="async">
+            <img src="./images/thumb/upper-deck-1.jpg" data-full="./images/upper-deck-1.jpg" alt="어퍼데크 캐빈 내부, 만타 그림과 푸른 창" width="1600" height="1067" decoding="async">
             <span class="g-overlay" aria-hidden="true"><span class="g-cat">어퍼데크</span><span class="g-zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2M11 8.4v5.2M8.4 11h5.2"/></svg></span></span>
           </button>
         </figure>
         <figure class="g-item" data-cat="upper" data-label="어퍼데크">
           <button class="g-btn" type="button" aria-label="어퍼데크 사진 크게 보기">
             
-            <img src="./images/thumb/upper-deck-2.jpg" data-full="./images/upper-deck-2.jpg" alt="어퍼데크 캐빈 침대와 창가" width="1600" height="1067" loading="lazy" decoding="async">
+            <img src="./images/thumb/upper-deck-2.jpg" data-full="./images/upper-deck-2.jpg" alt="어퍼데크 캐빈 침대와 창가" width="1600" height="1067" decoding="async">
             <span class="g-overlay" aria-hidden="true"><span class="g-cat">어퍼데크</span><span class="g-zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2M11 8.4v5.2M8.4 11h5.2"/></svg></span></span>
           </button>
         </figure>
         <figure class="g-item" data-cat="upper" data-label="어퍼데크">
           <button class="g-btn" type="button" aria-label="어퍼데크 사진 크게 보기">
             
-            <img src="./images/thumb/upper-deck-3.jpg" data-full="./images/upper-deck-3.jpg" alt="어퍼데크 트윈 캐빈" width="1600" height="1067" loading="lazy" decoding="async">
+            <img src="./images/thumb/upper-deck-3.jpg" data-full="./images/upper-deck-3.jpg" alt="어퍼데크 트윈 캐빈" width="1600" height="1067" decoding="async">
             <span class="g-overlay" aria-hidden="true"><span class="g-cat">어퍼데크</span><span class="g-zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2M11 8.4v5.2M8.4 11h5.2"/></svg></span></span>
           </button>
         </figure>
         <figure class="g-item" data-cat="upper" data-label="어퍼데크">
           <button class="g-btn" type="button" aria-label="어퍼데크 사진 크게 보기">
             
-            <img src="./images/thumb/upper-deck-4.jpg" data-full="./images/upper-deck-4.jpg" alt="어퍼데크 캐빈과 창밖의 바다" width="1600" height="1067" loading="lazy" decoding="async">
+            <img src="./images/thumb/upper-deck-4.jpg" data-full="./images/upper-deck-4.jpg" alt="어퍼데크 캐빈과 창밖의 바다" width="1600" height="1067" decoding="async">
             <span class="g-overlay" aria-hidden="true"><span class="g-cat">어퍼데크</span><span class="g-zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2M11 8.4v5.2M8.4 11h5.2"/></svg></span></span>
           </button>
         </figure>
         <figure class="g-item" data-cat="upper" data-label="어퍼데크">
           <button class="g-btn" type="button" aria-label="어퍼데크 사진 크게 보기">
             
-            <img src="./images/thumb/upper-deck-5.jpg" data-full="./images/upper-deck-5.jpg" alt="어퍼데크 캐빈의 트윈 베드" width="1600" height="1067" loading="lazy" decoding="async">
+            <img src="./images/thumb/upper-deck-5.jpg" data-full="./images/upper-deck-5.jpg" alt="어퍼데크 캐빈의 트윈 베드" width="1600" height="1067" decoding="async">
             <span class="g-overlay" aria-hidden="true"><span class="g-cat">어퍼데크</span><span class="g-zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2M11 8.4v5.2M8.4 11h5.2"/></svg></span></span>
           </button>
         </figure>
         <figure class="g-item" data-cat="lower" data-label="로워데크">
           <button class="g-btn" type="button" aria-label="로워데크 사진 크게 보기">
             
-            <img src="./images/thumb/lower-deck-1.jpg" data-full="./images/lower-deck-1.jpg" alt="로워데크 캐빈 내부와 수납장" width="1600" height="1067" loading="lazy" decoding="async">
+            <img src="./images/thumb/lower-deck-1.jpg" data-full="./images/lower-deck-1.jpg" alt="로워데크 캐빈 내부와 수납장" width="1600" height="1067" decoding="async">
             <span class="g-overlay" aria-hidden="true"><span class="g-cat">로워데크</span><span class="g-zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2M11 8.4v5.2M8.4 11h5.2"/></svg></span></span>
           </button>
         </figure>
         <figure class="g-item" data-cat="lower" data-label="로워데크">
           <button class="g-btn" type="button" aria-label="로워데크 사진 크게 보기">
             
-            <img src="./images/thumb/lower-deck-2.jpg" data-full="./images/lower-deck-2.jpg" alt="로워데크 캐빈 침대" width="1600" height="1067" loading="lazy" decoding="async">
+            <img src="./images/thumb/lower-deck-2.jpg" data-full="./images/lower-deck-2.jpg" alt="로워데크 캐빈 침대" width="1600" height="1067" decoding="async">
             <span class="g-overlay" aria-hidden="true"><span class="g-cat">로워데크</span><span class="g-zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2M11 8.4v5.2M8.4 11h5.2"/></svg></span></span>
           </button>
         </figure>
         <figure class="g-item" data-cat="lower" data-label="로워데크">
           <button class="g-btn" type="button" aria-label="로워데크 사진 크게 보기">
             
-            <img src="./images/thumb/lower-deck-3.jpg" data-full="./images/lower-deck-3.jpg" alt="로워데크 트윈 캐빈, 벽면 바다 그림" width="1600" height="1067" loading="lazy" decoding="async">
+            <img src="./images/thumb/lower-deck-3.jpg" data-full="./images/lower-deck-3.jpg" alt="로워데크 트윈 캐빈, 벽면 바다 그림" width="1600" height="1067" decoding="async">
             <span class="g-overlay" aria-hidden="true"><span class="g-cat">로워데크</span><span class="g-zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2M11 8.4v5.2M8.4 11h5.2"/></svg></span></span>
           </button>
         </figure>
         <figure class="g-item" data-cat="lower" data-label="로워데크">
           <button class="g-btn" type="button" aria-label="로워데크 사진 크게 보기">
             
-            <img src="./images/thumb/lower-deck-4.jpg" data-full="./images/lower-deck-4.jpg" alt="로워데크 캐빈의 트윈 베드와 옷장" width="1600" height="1067" loading="lazy" decoding="async">
+            <img src="./images/thumb/lower-deck-4.jpg" data-full="./images/lower-deck-4.jpg" alt="로워데크 캐빈의 트윈 베드와 옷장" width="1600" height="1067" decoding="async">
             <span class="g-overlay" aria-hidden="true"><span class="g-cat">로워데크</span><span class="g-zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2M11 8.4v5.2M8.4 11h5.2"/></svg></span></span>
           </button>
         </figure>
         <figure class="g-item" data-cat="lower" data-label="로워데크">
           <button class="g-btn" type="button" aria-label="로워데크 사진 크게 보기">
             
-            <img src="./images/thumb/lower-deck-5.jpg" data-full="./images/lower-deck-5.jpg" alt="로워데크 캐빈과 창" width="1600" height="1066" loading="lazy" decoding="async">
+            <img src="./images/thumb/lower-deck-5.jpg" data-full="./images/lower-deck-5.jpg" alt="로워데크 캐빈과 창" width="1600" height="1066" decoding="async">
             <span class="g-overlay" aria-hidden="true"><span class="g-cat">로워데크</span><span class="g-zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2M11 8.4v5.2M8.4 11h5.2"/></svg></span></span>
           </button>
         </figure>
         <figure class="g-item" data-cat="lower" data-label="로워데크">
           <button class="g-btn" type="button" aria-label="로워데크 사진 크게 보기">
             
-            <img src="./images/thumb/lower-deck-6.jpg" data-full="./images/lower-deck-6.jpg" alt="로워데크 캐빈 침구와 수납 공간" width="1600" height="1067" loading="lazy" decoding="async">
+            <img src="./images/thumb/lower-deck-6.jpg" data-full="./images/lower-deck-6.jpg" alt="로워데크 캐빈 침구와 수납 공간" width="1600" height="1067" decoding="async">
             <span class="g-overlay" aria-hidden="true"><span class="g-cat">로워데크</span><span class="g-zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2M11 8.4v5.2M8.4 11h5.2"/></svg></span></span>
           </button>
         </figure>
         <figure class="g-item" data-cat="lower" data-label="로워데크">
           <button class="g-btn" type="button" aria-label="로워데크 사진 크게 보기">
             
-            <img src="./images/thumb/lower-deck-7.jpg" data-full="./images/lower-deck-7.jpg" alt="로워데크 캐빈 내부" width="1600" height="1067" loading="lazy" decoding="async">
+            <img src="./images/thumb/lower-deck-7.jpg" data-full="./images/lower-deck-7.jpg" alt="로워데크 캐빈 내부" width="1600" height="1067" decoding="async">
             <span class="g-overlay" aria-hidden="true"><span class="g-cat">로워데크</span><span class="g-zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2M11 8.4v5.2M8.4 11h5.2"/></svg></span></span>
           </button>
         </figure>
         <figure class="g-item" data-cat="lower" data-label="로워데크">
           <button class="g-btn" type="button" aria-label="로워데크 사진 크게 보기">
             
-            <img src="./images/thumb/lower-deck-8.jpg" data-full="./images/lower-deck-8.jpg" alt="로워데크 캐빈과 원목 옷장" width="1600" height="1067" loading="lazy" decoding="async">
+            <img src="./images/thumb/lower-deck-8.jpg" data-full="./images/lower-deck-8.jpg" alt="로워데크 캐빈과 원목 옷장" width="1600" height="1067" decoding="async">
             <span class="g-overlay" aria-hidden="true"><span class="g-cat">로워데크</span><span class="g-zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2M11 8.4v5.2M8.4 11h5.2"/></svg></span></span>
           </button>
         </figure>
         <figure class="g-item" data-cat="lower" data-label="로워데크">
           <button class="g-btn" type="button" aria-label="로워데크 사진 크게 보기">
             
-            <img src="./images/thumb/lower-deck-9.jpg" data-full="./images/lower-deck-9.jpg" alt="로워데크 캐빈의 트윈 베드" width="1600" height="1066" loading="lazy" decoding="async">
+            <img src="./images/thumb/lower-deck-9.jpg" data-full="./images/lower-deck-9.jpg" alt="로워데크 캐빈의 트윈 베드" width="1600" height="1066" decoding="async">
             <span class="g-overlay" aria-hidden="true"><span class="g-cat">로워데크</span><span class="g-zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2M11 8.4v5.2M8.4 11h5.2"/></svg></span></span>
           </button>
         </figure>
         <figure class="g-item" data-cat="lower" data-label="로워데크">
           <button class="g-btn" type="button" aria-label="로워데크 사진 크게 보기">
             
-            <img src="./images/thumb/lower-deck-10.jpg" data-full="./images/lower-deck-10.jpg" alt="로워데크 캐빈 출입문과 옷장" width="1600" height="1067" loading="lazy" decoding="async">
+            <img src="./images/thumb/lower-deck-10.jpg" data-full="./images/lower-deck-10.jpg" alt="로워데크 캐빈 출입문과 옷장" width="1600" height="1067" decoding="async">
             <span class="g-overlay" aria-hidden="true"><span class="g-cat">로워데크</span><span class="g-zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2M11 8.4v5.2M8.4 11h5.2"/></svg></span></span>
           </button>
         </figure>
         <figure class="g-item" data-cat="bathroom" data-label="화장실">
           <button class="g-btn" type="button" aria-label="화장실 사진 크게 보기">
             
-            <img src="./images/thumb/bathroom-1.jpg" data-full="./images/bathroom-1.jpg" alt="객실 욕실의 세면대와 거울" width="1600" height="1066" loading="lazy" decoding="async">
+            <img src="./images/thumb/bathroom-1.jpg" data-full="./images/bathroom-1.jpg" alt="객실 욕실의 세면대와 거울" width="1600" height="1066" decoding="async">
             <span class="g-overlay" aria-hidden="true"><span class="g-cat">화장실</span><span class="g-zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2M11 8.4v5.2M8.4 11h5.2"/></svg></span></span>
           </button>
         </figure>
         <figure class="g-item" data-cat="bathroom" data-label="화장실">
           <button class="g-btn" type="button" aria-label="화장실 사진 크게 보기">
             
-            <img src="./images/thumb/bathroom-2.jpg" data-full="./images/bathroom-2.jpg" alt="객실 욕실의 샤워 공간" width="1066" height="1600" loading="lazy" decoding="async">
+            <img src="./images/thumb/bathroom-2.jpg" data-full="./images/bathroom-2.jpg" alt="객실 욕실의 샤워 공간" width="1066" height="1600" decoding="async">
             <span class="g-overlay" aria-hidden="true"><span class="g-cat">화장실</span><span class="g-zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2M11 8.4v5.2M8.4 11h5.2"/></svg></span></span>
           </button>
         </figure>
         <figure class="g-item" data-cat="bathroom" data-label="화장실">
           <button class="g-btn" type="button" aria-label="화장실 사진 크게 보기">
             
-            <img src="./images/thumb/bathroom-3.jpg" data-full="./images/bathroom-3.jpg" alt="객실 욕실의 변기와 세면대" width="1067" height="1600" loading="lazy" decoding="async">
+            <img src="./images/thumb/bathroom-3.jpg" data-full="./images/bathroom-3.jpg" alt="객실 욕실의 변기와 세면대" width="1067" height="1600" decoding="async">
             <span class="g-overlay" aria-hidden="true"><span class="g-cat">화장실</span><span class="g-zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2M11 8.4v5.2M8.4 11h5.2"/></svg></span></span>
           </button>
         </figure>
         <figure class="g-item" data-cat="main" data-label="메인데크">
           <button class="g-btn" type="button" aria-label="메인데크 사진 크게 보기">
             
-            <img src="./images/thumb/main-deck-1.jpg" data-full="./images/main-deck-1.jpg" alt="메인데크 라운지와 대형 스크린" width="1600" height="1067" loading="lazy" decoding="async">
+            <img src="./images/thumb/main-deck-1.jpg" data-full="./images/main-deck-1.jpg" alt="메인데크 라운지와 대형 스크린" width="1600" height="1067" decoding="async">
             <span class="g-overlay" aria-hidden="true"><span class="g-cat">메인데크</span><span class="g-zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2M11 8.4v5.2M8.4 11h5.2"/></svg></span></span>
           </button>
         </figure>
         <figure class="g-item" data-cat="main" data-label="메인데크">
           <button class="g-btn" type="button" aria-label="메인데크 사진 크게 보기">
             
-            <img src="./images/thumb/main-deck-2.jpg" data-full="./images/main-deck-2.jpg" alt="메인데크 라운지 소파와 창" width="1600" height="1067" loading="lazy" decoding="async">
+            <img src="./images/thumb/main-deck-2.jpg" data-full="./images/main-deck-2.jpg" alt="메인데크 라운지 소파와 창" width="1600" height="1067" decoding="async">
             <span class="g-overlay" aria-hidden="true"><span class="g-cat">메인데크</span><span class="g-zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2M11 8.4v5.2M8.4 11h5.2"/></svg></span></span>
           </button>
         </figure>
         <figure class="g-item" data-cat="main" data-label="메인데크">
           <button class="g-btn" type="button" aria-label="메인데크 사진 크게 보기">
             
-            <img src="./images/thumb/main-deck-3.jpg" data-full="./images/main-deck-3.jpg" alt="메인데크 라운지의 소파 좌석" width="1600" height="1066" loading="lazy" decoding="async">
+            <img src="./images/thumb/main-deck-3.jpg" data-full="./images/main-deck-3.jpg" alt="메인데크 라운지의 소파 좌석" width="1600" height="1066" decoding="async">
             <span class="g-overlay" aria-hidden="true"><span class="g-cat">메인데크</span><span class="g-zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2M11 8.4v5.2M8.4 11h5.2"/></svg></span></span>
           </button>
         </figure>
         <figure class="g-item" data-cat="main" data-label="메인데크">
           <button class="g-btn" type="button" aria-label="메인데크 사진 크게 보기">
             
-            <img src="./images/thumb/main-deck-4.jpg" data-full="./images/main-deck-4.jpg" alt="메인데크 라운지 전경" width="1600" height="1067" loading="lazy" decoding="async">
+            <img src="./images/thumb/main-deck-4.jpg" data-full="./images/main-deck-4.jpg" alt="메인데크 라운지 전경" width="1600" height="1067" decoding="async">
             <span class="g-overlay" aria-hidden="true"><span class="g-cat">메인데크</span><span class="g-zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2M11 8.4v5.2M8.4 11h5.2"/></svg></span></span>
           </button>
         </figure>
         <figure class="g-item" data-cat="main" data-label="메인데크">
           <button class="g-btn" type="button" aria-label="메인데크 사진 크게 보기">
             
-            <img src="./images/thumb/main-deck-5.jpg" data-full="./images/main-deck-5.jpg" alt="메인데크 다이닝 테이블" width="1600" height="1067" loading="lazy" decoding="async">
+            <img src="./images/thumb/main-deck-5.jpg" data-full="./images/main-deck-5.jpg" alt="메인데크 다이닝 테이블" width="1600" height="1067" decoding="async">
             <span class="g-overlay" aria-hidden="true"><span class="g-cat">메인데크</span><span class="g-zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2M11 8.4v5.2M8.4 11h5.2"/></svg></span></span>
           </button>
         </figure>
         <figure class="g-item" data-cat="main" data-label="메인데크">
           <button class="g-btn" type="button" aria-label="메인데크 사진 크게 보기">
             
-            <img src="./images/thumb/main-deck-6.jpg" data-full="./images/main-deck-6.jpg" alt="메인데크 야외 데크의 선베드" width="1600" height="1067" loading="lazy" decoding="async">
+            <img src="./images/thumb/main-deck-6.jpg" data-full="./images/main-deck-6.jpg" alt="메인데크 야외 데크의 선베드" width="1600" height="1067" decoding="async">
             <span class="g-overlay" aria-hidden="true"><span class="g-cat">메인데크</span><span class="g-zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2M11 8.4v5.2M8.4 11h5.2"/></svg></span></span>
           </button>
         </figure>
         <figure class="g-item" data-cat="main" data-label="메인데크">
           <button class="g-btn" type="button" aria-label="메인데크 사진 크게 보기">
             
-            <img src="./images/thumb/main-deck-7.jpg" data-full="./images/main-deck-7.jpg" alt="메인데크 야외 라운지 의자" width="1600" height="1067" loading="lazy" decoding="async">
+            <img src="./images/thumb/main-deck-7.jpg" data-full="./images/main-deck-7.jpg" alt="메인데크 야외 라운지 의자" width="1600" height="1067" decoding="async">
             <span class="g-overlay" aria-hidden="true"><span class="g-cat">메인데크</span><span class="g-zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2M11 8.4v5.2M8.4 11h5.2"/></svg></span></span>
           </button>
         </figure>
         <figure class="g-item" data-cat="main" data-label="메인데크">
           <button class="g-btn" type="button" aria-label="메인데크 사진 크게 보기">
             
-            <img src="./images/thumb/main-deck-8.jpg" data-full="./images/main-deck-8.jpg" alt="메인데크 야외 데크 전경" width="1600" height="1066" loading="lazy" decoding="async">
+            <img src="./images/thumb/main-deck-8.jpg" data-full="./images/main-deck-8.jpg" alt="메인데크 야외 데크 전경" width="1600" height="1066" decoding="async">
             <span class="g-overlay" aria-hidden="true"><span class="g-cat">메인데크</span><span class="g-zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2M11 8.4v5.2M8.4 11h5.2"/></svg></span></span>
           </button>
         </figure>
         <figure class="g-item" data-cat="main" data-label="메인데크">
           <button class="g-btn" type="button" aria-label="메인데크 사진 크게 보기">
             
-            <img src="./images/thumb/main-deck-9.jpg" data-full="./images/main-deck-9.jpg" alt="객실로 이어지는 복도와 계단" width="1067" height="1600" loading="lazy" decoding="async">
+            <img src="./images/thumb/main-deck-9.jpg" data-full="./images/main-deck-9.jpg" alt="객실로 이어지는 복도와 계단" width="1067" height="1600" decoding="async">
             <span class="g-overlay" aria-hidden="true"><span class="g-cat">메인데크</span><span class="g-zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2M11 8.4v5.2M8.4 11h5.2"/></svg></span></span>
           </button>
         </figure>
         <figure class="g-item" data-cat="main" data-label="메인데크">
           <button class="g-btn" type="button" aria-label="메인데크 사진 크게 보기">
             
-            <img src="./images/thumb/main-deck-10.jpg" data-full="./images/main-deck-10.jpg" alt="바다 그림이 걸린 객실 복도" width="1067" height="1600" loading="lazy" decoding="async">
+            <img src="./images/thumb/main-deck-10.jpg" data-full="./images/main-deck-10.jpg" alt="바다 그림이 걸린 객실 복도" width="1067" height="1600" decoding="async">
             <span class="g-overlay" aria-hidden="true"><span class="g-cat">메인데크</span><span class="g-zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2M11 8.4v5.2M8.4 11h5.2"/></svg></span></span>
           </button>
         </figure>
         <figure class="g-item" data-cat="main" data-label="메인데크">
           <button class="g-btn" type="button" aria-label="메인데크 사진 크게 보기">
             
-            <img src="./images/thumb/main-deck-11.jpg" data-full="./images/main-deck-11.jpg" alt="객실 복도" width="1067" height="1600" loading="lazy" decoding="async">
+            <img src="./images/thumb/main-deck-11.jpg" data-full="./images/main-deck-11.jpg" alt="객실 복도" width="1067" height="1600" decoding="async">
             <span class="g-overlay" aria-hidden="true"><span class="g-cat">메인데크</span><span class="g-zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2M11 8.4v5.2M8.4 11h5.2"/></svg></span></span>
           </button>
         </figure>
         <figure class="g-item" data-cat="plan" data-label="데크도면">
           <button class="g-btn" type="button" aria-label="데크도면 사진 크게 보기">
             
-            <img src="./images/thumb/deck-plan.png" data-full="./images/deck-plan.png" alt="로워데크·메인데크·어퍼데크·선데크로 구성된 MYNA 데크 도면" width="1081" height="740" loading="lazy" decoding="async">
+            <img src="./images/thumb/deck-plan.png" data-full="./images/deck-plan.png" alt="로워데크·메인데크·어퍼데크·선데크로 구성된 MYNA 데크 도면" width="1081" height="740" decoding="async">
             <span class="g-overlay" aria-hidden="true"><span class="g-cat">데크도면</span><span class="g-zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2M11 8.4v5.2M8.4 11h5.2"/></svg></span></span>
           </button>
         </figure>
