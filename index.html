@@ -148,6 +148,8 @@ h1,h2,h3,h4,p,figure,blockquote{margin:0}
 .hero h1 .accent{background:linear-gradient(100deg,#9BEFE3 0%,#5FD3C6 45%,#8FE6D9 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
 .hero-lead{font-size:clamp(15px,1.5vw,17px);color:rgba(255,255,255,.78);max-width:36em;line-height:1.78;letter-spacing:-.01em}
 .hero-lead strong{color:#fff;font-weight:700}
+.hero-lead .br-wide{display:none}
+@media (min-width:450px){.hero-lead .br-wide{display:inline}}
 .hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
 .hero-meta{margin-top:26px;display:flex;flex-wrap:wrap;gap:10px 22px;font-size:12.5px;color:rgba(255,255,255,.6);letter-spacing:-.01em}
 .hero-meta span{display:inline-flex;align-items:center;gap:7px}
@@ -552,8 +554,8 @@ table.rooms .dash{color:rgba(11,34,48,.25)}
 
         <p class="hero-lead">
           코모도보다 더 긴 다이빙 여정 —<br>
-          20대부터 40대까지 활발하고 유쾌한 팀원들의 리브어보드 풀차터,<br>
-          두 번째 콜라보 투어는 <strong>몰디브</strong>입니다. 🦈
+          20대부터 40대까지 활발하고 유쾌한 팀원들의 리브어보드 풀차터!<br class="br-wide">
+          두 번째 콜라보 투어는 <strong>몰디브</strong>입니다.&nbsp;🦈
         </p>
 
         <div class="hero-flags">
